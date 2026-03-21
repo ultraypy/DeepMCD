@@ -34,5 +34,4 @@ The script will automatically allocate loss weights between cell-type reconstruc
 
 Please see `requirements.txt` for minimal package versions to reproduce the environment.
 
-## License
-MIT
+
